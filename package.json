@@ -19,7 +19,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.9",
+    "@hono/node-server": "^2.1.11",
     "hono": "^4.13.22",
     "lucide-react": "^1.76.0",
     "react": "^19.0.0",
